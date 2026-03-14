@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1e1e1e;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.quiz-container {
+  background: #2c2c2c;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+  height: 80vh;
+  position: relative;
+}
+
+.btn-container {
+  display: flex;
+  flex-direction: column;
+  /* stack answers vertically */
+  gap: 10px;
+  /* space between buttons */
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #444;
+  /* base color */
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  /* shadow */
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #555;
+}
+
+.correct {
+  background-color: #4caf50;
+  /* green for correct */
+  color: white;
+}
+
+.incorrect {
+  background-color: #f44336;
+  /* red for wrong */
+  color: white;
+}
+
+#next-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: none;
+}
+
+#restart-btn {
+  background-color: orange;
+  border-radius: 5px;
+  padding: 10px;
+  font-weight: 600;
+  font-size: 16px;
+
+}
+
+#score-container {
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  bottom: 50%;
+  font-size: 20px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+}
+
+#restart-btn {
+  position: absolute;
+  bottom: 50px;
+  right: 50px;
+
+
+}
+
+.hide {
+  display: none;
+}
